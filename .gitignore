@@ -1,0 +1,20 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Python caches and local environments
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Local runs and outputs
+runs/
+
+# OS metadata
+.DS_Store
+
+# artifacts/ must NEVER be ignored
+!artifacts/
+!artifacts/**
